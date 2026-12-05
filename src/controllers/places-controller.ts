@@ -4,10 +4,8 @@ import { ok } from "../utils/http-helper";
 
 export const getPlace = async (req: Request, res: Response) => {
     
-    const data = await getPlaceService();
-    
-    const response = await ok(data);
+    const httpResponse = await getPlaceService();
 
-    res.status(response.statusCode).json(response.body);
+    res.status(httpResponse.statusCode).json(httpResponse.body);
 
 }
