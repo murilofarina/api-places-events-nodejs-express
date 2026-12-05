@@ -1,8 +1,9 @@
+import * as PlaceRepository from "../../repositories/places-repository";
 import { noContent, ok } from "../../utils/http-helper";
 
 export const getPlaceService = async () => {
 
-    const data = { place: "quinta-aula" };
+    const data = await PlaceRepository.findAllPlaces();
     let response = null;
 
     if(data) {
