@@ -1,7 +1,4 @@
-interface PlaceModel {
-    id: number;
-    name: string;
-}
+import { PlaceModel } from "../models/place-model";
 
 const database: PlaceModel[] = [
     { id: 1, name: "quinta-aula" },
