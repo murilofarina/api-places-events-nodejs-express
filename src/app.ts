@@ -1,13 +1,12 @@
 import express, { Request, Response } from "express"
+import { getPlayer } from "./controllers/places-controller";
 
 function createApp() {
     const app = express();
 
-    app.use(express.json()); // middleware
+    app.use(express.json());
 
-    app.get("/", (req: Request, res: Response) => {
-        res.status(200).json({ place: "quinta-aula" });
-    });
+    app.get("/", getPlayer);
 
     return app;
 }
