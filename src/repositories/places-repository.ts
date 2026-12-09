@@ -582,3 +582,7 @@ export const findPlaceById = async (
 ): Promise<PlaceModel | undefined> => {
     return database.find(place => place.id === id);
 };
+
+export const insertPlayer = async (place: PlaceModel) => {
+  database.push(place);
+}

@@ -1,10 +1,11 @@
 import { Request, Response } from "express";
-import * as service from "../services/places/get-place-service";
+import * as serviceGet from "../services/places/get-place-service";
+import * as servicePost from "../services/places/post-place-service";
 import * as httpHelper from "../utils/http-helper";
 
 export const getPlace = async (req: Request, res: Response) => {
     
-    const httpResponse = await service.getPlaceService();
+    const httpResponse = await serviceGet.getPlaceService();
 
     res.status(httpResponse.statusCode).json(httpResponse.body);
 
@@ -24,7 +25,19 @@ export const getPlaceById = async (req: Request, res: Response) => {
 
     const id = parseInt(idParam, 10);
 
-    const httpResponse = await service.getPlaceByIdService(id);
+    const httpResponse = await serviceGet.getPlaceByIdService(id);
 
     res.status(httpResponse.statusCode).json(httpResponse.body);
 }
+
+export const postPlace = async (req: Request, res: Response) => {
+
+    const bodyValue = req.body;
+
+    const httpResponse = await servicePost.postPlaceService(bodyValue);
+
+    if(httpResponse) {
+        res.status(httpResponse.statusCode).json(httpResponse.body);
+    }
+    
+};
