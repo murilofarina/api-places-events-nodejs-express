@@ -5,6 +5,7 @@ const router = Router();
 
 router.get("/places", PlaceController.getPlace);
 router.post("/places", PlaceController.postPlace);
+router.delete("/places/:id", PlaceController.deletePlace);
 
 router.get("/places/:id", PlaceController.getPlaceById);
 

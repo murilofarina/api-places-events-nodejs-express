@@ -1,6 +1,7 @@
 import { Request, Response } from "express";
 import * as serviceGet from "../services/places/get-place-service";
 import * as servicePost from "../services/places/post-place-service";
+import * as serviceDelete from "../services/places/delete-place-service";
 import * as httpHelper from "../utils/http-helper";
 
 export const getPlace = async (req: Request, res: Response) => {
@@ -41,3 +42,12 @@ export const postPlace = async (req: Request, res: Response) => {
     }
     
 };
+
+export const deletePlace = async (req: Request, res: Response) => {
+
+    const id = parseInt(req.params.id);
+    const httpResponse = await serviceDelete.deletePlaceService(id);
+
+    res.status(httpResponse.statusCode).json(httpResponse.body);
+
+}
