@@ -45,7 +45,17 @@ export const postPlace = async (req: Request, res: Response) => {
 
 export const deletePlace = async (req: Request, res: Response) => {
 
-    const id = parseInt(req.params.id);
+    const idParam = req.params.id;
+
+    if(typeof idParam !== "string") {
+        const httpResponse = await httpHelper.badRequest();
+
+        res.status(httpResponse.statusCode).json(httpResponse.body);
+
+        return;
+    }
+
+    const id = parseInt(idParam, 10);
     const httpResponse = await serviceDelete.deletePlaceService(id);
 
     res.status(httpResponse.statusCode).json(httpResponse.body);
