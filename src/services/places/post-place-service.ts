@@ -9,11 +9,11 @@ export const postPlaceService = async (place: PlaceModel) => {
     if(!place || typeof place !== "object" || Object.keys(place).length !== 0) {
 
         await PlaceRepository.insertPlayer(place);
-        response = HttpResponse.created();
+        response = await HttpResponse.created();
 
     } else {
 
-        response = HttpResponse.badRequest();
+        response = await HttpResponse.badRequest();
 
     }
     return response; 

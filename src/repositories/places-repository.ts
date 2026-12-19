@@ -1,4 +1,5 @@
 import { PlaceModel } from "../models/place-model";
+import { StatisticsModel } from "../models/statistics.model";
 
 const database: PlaceModel[] = [
     {
@@ -585,14 +586,28 @@ export const findPlaceById = async (
 
 export const insertPlayer = async (place: PlaceModel) => {
   database.push(place);
-}
+};
 
 export const deleteOnePlayer = async (id: number) => {
 
-  const index = database.findIndex( p => p.id === id);
+  const index = database.findIndex( place => place.id === id);
 
   if(index !== -1) {
     database.splice(index, 1);
+    return true;
+  }
+  return false;
+};
+
+export const findAndModifyPlace = async (
+  id: number, statistics: StatisticsModel
+): Promise<PlaceModel> => {
+
+  const placeIndex = database.findIndex( place => place.id === id )
+
+  if(placeIndex !== -1) {
+    database[placeIndex].statistics = statistics;
   }
 
-}
+  return database[placeIndex];
+};
