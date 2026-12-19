@@ -1,0 +1,91 @@
+[
+  { "id": 1, "placeId": 1, "name": "Noite da Parrilla Argentina", "category": "Gastronomy", "date": "2027-01-08", "time": "20:00", "price": 120, "capacity": 80 },
+  { "id": 2, "placeId": 1, "name": "Harmonização de Vinhos e Carnes", "category": "Tasting", "date": "2027-02-05", "time": "20:30", "price": 180, "capacity": 50 },
+
+  { "id": 3, "placeId": 2, "name": "Rodízio de Massas Artesanais", "category": "Gastronomy", "date": "2027-01-09", "time": "19:00", "price": 45, "capacity": 70 },
+  { "id": 4, "placeId": 2, "name": "Jantar Italiano ao Ar Livre", "category": "Gastronomy", "date": "2027-02-12", "time": "19:30", "price": 50, "capacity": 85 },
+
+  { "id": 5, "placeId": 3, "name": "Menu Autoral de Verão", "category": "Gastronomy", "date": "2027-01-15", "time": "20:00", "price": 130, "capacity": 55 },
+  { "id": 6, "placeId": 3, "name": "Jantar às Cegas Sensorial", "category": "Experience", "date": "2027-02-19", "time": "20:30", "price": 170, "capacity": 40 },
+
+  { "id": 7, "placeId": 4, "name": "Brunch ao Ar Livre", "category": "Gastronomy", "date": "2027-01-10", "time": "10:00", "price": 40, "capacity": 50 },
+  { "id": 8, "placeId": 4, "name": "Noite de Crepes e Vinhos", "category": "Gastronomy", "date": "2027-02-14", "time": "20:00", "price": 65, "capacity": 50 },
+
+  { "id": 9, "placeId": 5, "name": "Festival de Culinária Mexicana Contemporânea", "category": "Gastronomy", "date": "2027-01-16", "time": "19:30", "price": 115, "capacity": 85 },
+  { "id": 10, "placeId": 5, "name": "Noite de Tacos e Tequilas Premium", "category": "Tasting", "date": "2027-02-13", "time": "20:00", "price": 140, "capacity": 70 },
+
+  { "id": 11, "placeId": 6, "name": "Quinta do Rock Acústico", "category": "Live Music", "date": "2027-01-07", "time": "21:00", "price": 15, "capacity": 100 },
+  { "id": 12, "placeId": 6, "name": "Torneio Amador de Sinuca", "category": "Games", "date": "2027-01-29", "time": "20:00", "price": 20, "capacity": 64 },
+
+  { "id": 13, "placeId": 7, "name": "Happy Hour da Esquina", "category": "Social", "date": "2027-01-08", "time": "18:00", "price": 0, "capacity": 120 },
+  { "id": 14, "placeId": 7, "name": "Quiz Night na Calçada", "category": "Games", "date": "2027-02-18", "time": "20:00", "price": 15, "capacity": 80 },
+
+  { "id": 15, "placeId": 8, "name": "Roda de Samba do Ipê", "category": "Live Music", "date": "2027-01-09", "time": "19:00", "price": 15, "capacity": 110 },
+  { "id": 16, "placeId": 8, "name": "Campeonato de Sinuca em Duplas", "category": "Games", "date": "2027-02-05", "time": "20:00", "price": 20, "capacity": 60 },
+
+  { "id": 17, "placeId": 9, "name": "Acústico MPB na Área Externa", "category": "Live Music", "date": "2027-01-10", "time": "18:30", "price": 15, "capacity": 130 },
+  { "id": 18, "placeId": 9, "name": "Tributo a Tim Maia & Jorge Ben", "category": "Live Music", "date": "2027-02-13", "time": "21:00", "price": 25, "capacity": 150 },
+
+  { "id": 19, "placeId": 10, "name": "Degustação de Gins Importados", "category": "Tasting", "date": "2027-01-15", "time": "19:30", "price": 95, "capacity": 60 },
+  { "id": 20, "placeId": 10, "name": "Torneio VIP de Sinuca Bola 8", "category": "Games", "date": "2027-02-12", "time": "20:30", "price": 50, "capacity": 48 },
+
+  { "id": 21, "placeId": 11, "name": "Tributo ao Classic Rock Anos 80", "category": "Live Music", "date": "2027-01-08", "time": "22:00", "price": 45, "capacity": 150 },
+  { "id": 22, "placeId": 11, "name": "Especial Queen & Pink Floyd", "category": "Live Music", "date": "2027-02-19", "time": "22:00", "price": 60, "capacity": 160 },
+
+  { "id": 23, "placeId": 12, "name": "Noite do Vinil: Jazz & Soul", "category": "Music", "date": "2027-01-09", "time": "20:00", "price": 45, "capacity": 110 },
+  { "id": 24, "placeId": 12, "name": "Feira de Discos e Cervejas Especiais", "category": "Cultural", "date": "2027-02-06", "time": "15:00", "price": 30, "capacity": 140 },
+
+  { "id": 25, "placeId": 13, "name": "Noite Irlandesa com Folk ao Vivo", "category": "Live Music", "date": "2027-01-15", "time": "21:00", "price": 50, "capacity": 120 },
+  { "id": 26, "placeId": 13, "name": "Degustação de Whiskies Single Malt", "category": "Tasting", "date": "2027-02-12", "time": "20:00", "price": 150, "capacity": 45 },
+
+  { "id": 27, "placeId": 14, "name": "Jazz Quartet no Terraço", "category": "Live Music", "date": "2027-01-16", "time": "20:30", "price": 60, "capacity": 100 },
+  { "id": 28, "placeId": 14, "name": "Tributo a Amy Winehouse", "category": "Live Music", "date": "2027-02-27", "time": "21:30", "price": 65, "capacity": 120 },
+
+  { "id": 29, "placeId": 15, "name": "Festa Flashback Anos 90 e 2000", "category": "Party", "date": "2027-01-09", "time": "22:00", "price": 20, "capacity": 180 },
+  { "id": 30, "placeId": 15, "name": "Batalha de DJs + Torneio de Sinuca", "category": "Party", "date": "2027-02-06", "time": "21:00", "price": 20, "capacity": 170 },
+
+  { "id": 31, "placeId": 16, "name": "Neon Glow Party", "category": "Party", "date": "2027-01-08", "time": "23:00", "price": 50, "capacity": 350 },
+  { "id": 32, "placeId": 16, "name": "Electro House & Live Sax", "category": "Live Music", "date": "2027-02-06", "time": "23:00", "price": 60, "capacity": 380 },
+
+  { "id": 33, "placeId": 17, "name": "Órbita Techno Session", "category": "Party", "date": "2027-01-09", "time": "23:30", "price": 45, "capacity": 300 },
+  { "id": 34, "placeId": 17, "name": "Deep House All Night Long", "category": "Party", "date": "2027-02-20", "time": "23:00", "price": 50, "capacity": 320 },
+
+  { "id": 35, "placeId": 18, "name": "Distrito VIP: Sertanejo Universitário", "category": "Live Music", "date": "2027-01-15", "time": "23:00", "price": 90, "capacity": 450 },
+  { "id": 36, "placeId": 18, "name": "Festival Eletrônico Distrito 21", "category": "Party", "date": "2027-02-19", "time": "23:00", "price": 110, "capacity": 500 },
+
+  { "id": 37, "placeId": 19, "name": "Quinta Universitária no Pulse", "category": "Party", "date": "2027-01-14", "time": "22:30", "price": 20, "capacity": 280 },
+  { "id": 38, "placeId": 19, "name": "Sexta do Funk & Banda ao Vivo", "category": "Live Music", "date": "2027-02-12", "time": "23:00", "price": 25, "capacity": 300 },
+
+  { "id": 39, "placeId": 20, "name": "Eclipse: Melodic Techno Night", "category": "Party", "date": "2027-01-16", "time": "23:30", "price": 100, "capacity": 320 },
+  { "id": 40, "placeId": 20, "name": "Full Moon Party", "category": "Party", "date": "2027-02-20", "time": "23:00", "price": 115, "capacity": 350 },
+
+  { "id": 41, "placeId": 21, "name": "Clube do Livro & Café Coado", "category": "Cultural", "date": "2027-01-10", "time": "16:00", "price": 15, "capacity": 30 },
+  { "id": 42, "placeId": 21, "name": "Oficina de Métodos de Extração", "category": "Workshop", "date": "2027-02-07", "time": "15:00", "price": 35, "capacity": 20 },
+
+  { "id": 43, "placeId": 22, "name": "Café da Manhã Comunitário no Jardim", "category": "Gastronomy", "date": "2027-01-17", "time": "09:00", "price": 25, "capacity": 50 },
+  { "id": 44, "placeId": 22, "name": "Oficina de Aquarela ao Ar Livre", "category": "Workshop", "date": "2027-02-14", "time": "15:00", "price": 40, "capacity": 25 },
+
+  { "id": 45, "placeId": 23, "name": "Cupping Aberto de Cafés Especiais", "category": "Tasting", "date": "2027-01-09", "time": "15:00", "price": 25, "capacity": 30 },
+  { "id": 46, "placeId": 23, "name": "Workshop de Latte Art para Iniciantes", "category": "Workshop", "date": "2027-02-06", "time": "14:00", "price": 45, "capacity": 16 },
+
+  { "id": 47, "placeId": 24, "name": "Yoga Matinal + Brunch Saudável", "category": "Wellness", "date": "2027-01-16", "time": "08:30", "price": 35, "capacity": 30 },
+  { "id": 48, "placeId": 24, "name": "Encontro de Fotografia Analógica", "category": "Cultural", "date": "2027-02-13", "time": "10:00", "price": 15, "capacity": 35 },
+
+  { "id": 49, "placeId": 25, "name": "Degustação Guiada de Grãos Raros", "category": "Tasting", "date": "2027-01-15", "time": "17:00", "price": 85, "capacity": 24 },
+  { "id": 50, "placeId": 25, "name": "Curso Intensivo de Barista", "category": "Workshop", "date": "2027-02-19", "time": "13:00", "price": 160, "capacity": 12 },
+
+  { "id": 51, "placeId": 26, "name": "Copa Prudente de Sinuca", "category": "Sports", "date": "2027-01-10", "time": "14:00", "price": 50, "capacity": 120 },
+  { "id": 52, "placeId": 26, "name": "Torneio Relâmpago Bola 9", "category": "Sports", "date": "2027-02-07", "time": "15:00", "price": 45, "capacity": 96 },
+
+  { "id": 53, "placeId": 27, "name": "Liga Amadora de Boliche", "category": "Sports", "date": "2027-01-12", "time": "19:30", "price": 30, "capacity": 90 },
+  { "id": 54, "placeId": 27, "name": "Cosmic Bowling: Boliche no Escuro", "category": "Party", "date": "2027-02-14", "time": "21:00", "price": 35, "capacity": 120 },
+
+  { "id": 55, "placeId": 28, "name": "Campeonato de Street Fighter & Tekken", "category": "Games", "date": "2027-01-16", "time": "15:00", "price": 65, "capacity": 100 },
+  { "id": 56, "placeId": 28, "name": "Corujão Gamer Retrô", "category": "Games", "date": "2027-02-13", "time": "22:00", "price": 90, "capacity": 80 },
+
+  { "id": 57, "placeId": 29, "name": "Desafio Especial: O Mistério da Mansão", "category": "Experience", "date": "2027-01-15", "time": "19:00", "price": 70, "capacity": 36 },
+  { "id": 58, "placeId": 29, "name": "Noite de Terror no Escape Lab", "category": "Experience", "date": "2027-02-20", "time": "21:00", "price": 80, "capacity": 40 },
+
+  { "id": 59, "placeId": 30, "name": "Stand-up Comedy Nacional", "category": "Comedy", "date": "2027-01-17", "time": "20:00", "price": 90, "capacity": 280 },
+  { "id": 60, "placeId": 30, "name": "Orquestra Sinfônica: Clássicos do Cinema", "category": "Live Music", "date": "2027-02-05", "time": "20:30", "price": 120, "capacity": 300 }
+]

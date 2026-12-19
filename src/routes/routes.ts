@@ -11,6 +11,7 @@ router.patch("/places/:id", PlaceController.updatePlace);
 router.get("/places/:id", PlaceController.getPlaceById);
 
 router.get("/events", EventController.getEvent);
+router.post("/events", EventController.postEvent);
 
 
 export default router;
